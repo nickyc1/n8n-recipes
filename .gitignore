@@ -1,0 +1,9 @@
+output/
+*.local.json
+my-workflows/
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.env
+.env.local
