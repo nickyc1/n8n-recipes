@@ -1,5 +1,9 @@
 # n8n-recipes
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://makeapullrequest.com)
+
+
 A [Claude Code](https://claude.com/claude-code) skill for designing, building, debugging, and version-controlling [n8n](https://n8n.io/) workflows — plus a recipe library of common marketing and operations automations.
 
 ## Why this exists
